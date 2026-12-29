@@ -20,7 +20,7 @@ mean and variance of the computed function values.
  Type your code in New Editor 
  Save the file 
  Execute the code 
- If any Error, correct it in code and execute again 
+ If any Error,correct it in code and execute again 
  Verify the generated results
 # CALCULATION 
 
