@@ -23,9 +23,13 @@ mean and variance of the computed function values.
  If any Error,correct it in code and execute again 
  Verify the generated results
 # CALCULATION 
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-30 at 1 41 53 PM" src="https://github.com/user-attachments/assets/3e576d53-48db-4e25-857a-ad9b6a6c8bdb" />
 
 
-# TABULATION 
+
+# GRAPH
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-30 at 1 42 16 PM" src="https://github.com/user-attachments/assets/d018ef9e-c9f8-4627-af8f-2290faa977ee" />
 
 
 # RESULT 
+The mean and Variance of the signal x and the cross correlation of x and y were calculated and plotted using Scialb.
